@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-11-27",
-  "time": "1:30 PM",
-  "team": "Boys Green Basketball",
-  "level": "Freshman",
-  "opponent": "Olympian",
-  "homeAway": "Away",
-  "location": "Valhalla",
-  "id": "4991742@mmboltapi.azurewebsites.net|2026-11-27"
- },
- {
   "date": "2026-11-28",
   "time": "6:00 PM",
   "team": "Boys Basketball",
@@ -948,5 +938,35 @@
   "homeAway": "Away",
   "location": "Montgomery HS",
   "id": "5014213@mmboltapi.azurewebsites.net|2026-12-26"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "12:00 PM",
+  "team": "Boys Basketball",
+  "level": "JV",
+  "opponent": "Eastlake HS",
+  "homeAway": "Away",
+  "location": "Crawford HS",
+  "id": "5014456@mmboltapi.azurewebsites.net|2026-12-28"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "10:30 AM",
+  "team": "Girls Basketball",
+  "level": "Varsity",
+  "opponent": "Rancho Bernardo",
+  "homeAway": "Away",
+  "location": "Montgomery High School",
+  "id": "5014205@mmboltapi.azurewebsites.net|2026-12-28"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "10:30 AM",
+  "team": "Girls Basketball",
+  "level": "JV",
+  "opponent": "Mission Hills",
+  "homeAway": "Away",
+  "location": "Montgomery HS",
+  "id": "5014214@mmboltapi.azurewebsites.net|2026-12-28"
  }
 ]
