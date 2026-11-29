@@ -1,35 +1,5 @@
 [
  {
-  "date": "2026-11-28",
-  "time": "6:00 PM",
-  "team": "Boys Basketball",
-  "level": "Varsity",
-  "opponent": "St. Augustine",
-  "homeAway": "Away",
-  "location": "Canyon Hills High School",
-  "id": "5023181@mmboltapi.azurewebsites.net|2026-11-28"
- },
- {
-  "date": "2026-11-28",
-  "time": "4:30 PM",
-  "team": "Boys Green Basketball",
-  "level": "Freshman",
-  "opponent": "Carlsbad",
-  "homeAway": "Away",
-  "location": "Valhalla",
-  "id": "4991743@mmboltapi.azurewebsites.net|2026-11-28"
- },
- {
-  "date": "2026-11-28",
-  "time": "9:00 AM",
-  "team": "Girls Soccer",
-  "level": "Novice",
-  "opponent": "Our Lady of Peace",
-  "homeAway": "Home",
-  "location": "Benton Hart Stadium",
-  "id": "4932313@mmboltapi.azurewebsites.net|2026-11-28"
- },
- {
   "date": "2026-11-30",
   "time": "7:00 PM",
   "team": "Boys Soccer",
@@ -174,8 +144,8 @@
   "time": "7:00 PM",
   "team": "Boys Soccer",
   "level": "Freshman",
-  "opponent": "Helix",
-  "homeAway": "Away",
+  "opponent": "Otay Ranch",
+  "homeAway": "Home",
   "location": "Helix High School",
   "id": "4981867@mmboltapi.azurewebsites.net|2026-12-03"
  },
@@ -791,7 +761,7 @@
  },
  {
   "date": "2026-12-19",
-  "time": "10:00 AM",
+  "time": "8:00 AM",
   "team": "Boys Soccer",
   "level": "Freshman",
   "opponent": "Hoover",
@@ -968,5 +938,45 @@
   "homeAway": "Away",
   "location": "Montgomery HS",
   "id": "5014214@mmboltapi.azurewebsites.net|2026-12-28"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "7:30 PM",
+  "team": "Boys Basketball",
+  "level": "JV",
+  "opponent": "Morse",
+  "homeAway": "Away",
+  "location": "Crawford HS",
+  "id": "5014457@mmboltapi.azurewebsites.net|2026-12-29"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "12:00 PM",
+  "team": "Girls Basketball",
+  "level": "Varsity",
+  "opponent": "Lincoln HS",
+  "homeAway": "Away",
+  "location": "Montgomery High School",
+  "id": "5014206@mmboltapi.azurewebsites.net|2026-12-29"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "10:30 AM",
+  "team": "Girls Basketball",
+  "level": "JV",
+  "opponent": "San Diego HS",
+  "homeAway": "Away",
+  "location": "Montgomery HS",
+  "id": "5014215@mmboltapi.azurewebsites.net|2026-12-29"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "9:00 AM",
+  "team": "Girls Wrestling",
+  "level": "Varsity",
+  "opponent": "Girls Battle for the Belt",
+  "homeAway": "Away",
+  "location": "Temecula Valley High School",
+  "id": "4941244@mmboltapi.azurewebsites.net|2026-12-29"
  }
 ]
