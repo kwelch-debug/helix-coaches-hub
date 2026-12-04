@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emergency Action Plan · Helix Coaches Hub</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--green:#024A3C;--red:#C8102E;--red-soft:#FDE8EA;--bg:#F3F5F4;--card:#fff;--ink:#16201D;--muted:#5B6662;--line:#DCE3E0;--chip:#fff}
+@media (prefers-color-scheme: dark){:root{--bg:#0E1513;--card:#17211E;--ink:#E7EEEB;--muted:#9FB0AA;--line:#2A3833;--red-soft:#3A1418;--chip:#0F1916}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+header{background:var(--red);color:#fff;padding:16px}
+header div{max-width:760px;margin:0 auto;display:flex;align-items:center;gap:12px}
+header img{height:40px}
+header h1{margin:0;font-size:20px}
+header a{color:#fff;font-size:14px}
+main{max-width:760px;margin:0 auto;padding:16px}
+.call{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-size:22px;border-radius:14px;padding:16px;margin-bottom:14px;min-height:60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:14px}
+.card h2{font-size:17px;margin:0 0 10px}
+.card h3{font-size:15px;margin:14px 0 6px}
+.muted{color:var(--muted);font-size:14px}
+.contacts a{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none;min-height:44px;align-items:center}
+.contacts a:first-child{border-top:0}
+.contacts a b{color:var(--red);white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+dl{margin:0;display:grid;grid-template-columns:1fr;gap:2px 12px}
+@media(min-width:560px){dl{grid-template-columns:150px 1fr}}
+dt{font-weight:700;font-size:14px;color:var(--muted)}
+dd{margin:0 0 8px}
+ol,ul{margin:0;padding-left:22px}
+li{margin:3px 0}
+.steps>li{margin:8px 0}
+.alert{background:var(--red-soft);border-left:4px solid var(--red);border-radius:10px;padding:10px 12px;margin:10px 0}
+details{border-top:1px solid var(--line);padding:10px 0}
+details:first-of-type{border-top:0}
+summary{font-weight:700;cursor:pointer;min-height:32px}
+</style>
+</head>
+<body>
+<header><div><img src="logo-h-white.svg" alt=""><div><h1>Emergency Action Plan</h1><a href="./">← Back to the Coaches Hub</a></div></div></header>
+<main>
+  <a class="call" href="tel:911">📞 Call 911</a>
+
+  <div class="card contacts">
+    <h2>Emergency contacts</h2>
+    <a href="tel:+16196441940,299"><span>Training Room</span><b>619-644-1940 x299</b></a>
+    <a href="tel:+17607036813"><span>Andie Jimenez, MAT, ATC</span><b>760-703-6813</b></a>
+    <a href="tel:+16193129068"><span>Chris Whyte, ATC</span><b>619-312-9068</b></a>
+    <a href="tel:+16196441940,271"><span>Nurse</span><b>619-644-1940 x271</b></a>
+  </div>
+
+  <div class="card">
+    <h2>Where are you?</h2>
+    <div class="chips" id="chips" role="group" aria-label="Choose a site"></div>
+    <div id="site"></div>
+  </div>
+
+  <div class="card">
+    <h2>Every emergency: what to do</h2>
+    <ol class="steps" type="I">
+      <li><b>Provide emergency care</b> (first aid / CPR). Send someone for the AED listed for your site above.</li>
+      <li><b>Call 911.</b> Tell the dispatcher:
+        <ul>
+          <li>Your name</li>
+          <li>Exact location and directions (shown above for your site)</li>
+          <li>Where you will meet EMS</li>
+          <li>The number you are calling from</li>
+          <li>Number of injured individuals</li>
+          <li>Their condition</li>
+          <li>The care being provided</li>
+          <li><b>Hang up only after the dispatcher hangs up.</b></li>
+        </ul>
+      </li>
+      <li>Contact the certified athletic trainer if you haven't already.</li>
+      <li>Contact the athlete's parents/guardian.</li>
+      <li>Send someone to meet EMS at the meeting spot, with keys to any locked gates or doors.</li>
+      <li>Control the crowd and other athletes; keep others away.</li>
+      <li>Make sure someone goes with the athlete to the hospital.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>The plan in detail</h2>
+    <p>An emergency is any sudden, life-threatening injury or illness that needs immediate medical attention. An athletic trainer won't always be on hand, so coaches may need to give CPR and first aid. <b>All stipend coaches are required to have and keep CPR certification.</b> Everyone who works with athletes should know this plan.</p>
+
+    <details>
+      <summary>Emergency team roles</summary>
+      <h3>A. Immediate care of the athlete</h3>
+      <p>The most qualified person on scene gives care; others yield to them. Decide who that is before each practice or event.</p>
+      <h3>B. Emergency equipment retrieval</h3>
+      <p>Anyone who knows the equipment and where it is (student athletic trainers, coaches, managers). Know what equipment is at your venue and how it works.</p>
+      <h3>C. Calling EMS</h3>
+      <p>Call as soon as the situation is an emergency; time matters most. Pick someone calm, clear, and familiar with the location.</p>
+      <h3>D. Meeting EMS</h3>
+      <p>One person meets the ambulance and leads them to the athlete. They should have keys to any locked gates or doors in the way.</p>
+    </details>
+
+    <details>
+      <summary>Emergency equipment</summary>
+      <ul>
+        <li><b>EpiPen:</b> athlete keeps it with them at all times</li>
+        <li><b>Asthma inhaler:</b> athlete keeps it with them at all times</li>
+        <li><b>Glucose tablets:</b> athlete keeps them with them at all times; some in the Athletic Training Room</li>
+        <li><b>Insulin:</b> athlete keeps it with them at all times</li>
+        <li><b>AED:</b> Athletic Training Room (see your site above for the closest one)</li>
+        <li><b>Splint:</b> Athletic Training Room</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>Preventing emergencies</summary>
+      <ul>
+        <li>Required pre-participation physical exams</li>
+        <li>Properly sized and maintained equipment</li>
+        <li>Safe, well-maintained playing surfaces</li>
+      </ul>
+    </details>
+  </div>
+
+  <p class="muted">From the 2026–27 Helix Athletics Emergency Action Plan. Gate codes aren't posted here: get them from the athletic office or your printed EAP.</p>
+</main>
+
+<script>
+/* ===== EDIT HERE: one entry per site ===== */
+const SITES = [
+  { id: "gym", name: "Gym",
+    location: "Gymnasium, 4200 Lowell Street, La Mesa 91941 (parking lot off Lowell)",
+    access: ["Key F5 opens the parking lot gate.", "Have someone meet the ambulance at the top of the stairs at the front of the school."],
+    aed: "Gym foyer",
+    directions: "Lowell Street → student parking lot → gate at the top of the ramp leads to the gym.",
+    meet: "Top of the ramp in the student parking lot" },
+  { id: "beach", name: "Beach Volleyball",
+    location: "Beach volleyball courts, 4200 Lowell Street, La Mesa 91941 (parking lot off Lowell)",
+    access: ["Key F5 opens the parking lot gate.", "Have someone meet the ambulance at the top of the stairs at the front of the school."],
+    aed: "Gym foyer (Key FK5) or Sports Medicine Ice Room (Key FM20)",
+    directions: "Lowell Street → student parking lot → gate at the top of the ramp leads to the gym.",
+    meet: "Top of the ramp in the student parking lot" },
+  { id: "stadium", name: "Stadium",
+    location: "Stadium, 7323 University Ave (parking lot off Lowell)",
+    access: ["Home side: top gate uses the gate code (ask the athletic office); Key F5 opens the large bottom gate to the field.", "Visitors side: maintenance gate to the field, Key 20M69; staff lot gate by maintenance, Key PF or F5."],
+    aed: "Sports Medicine Ice Room (Key FM20); Key F5 for the gate before it",
+    directions: "Lowell Street → student parking lot → far ramp leads down to the lower parking lot and stadium.",
+    meet: "Top of the ramp in the student parking lot" },
+  { id: "baseball", name: "Baseball",
+    location: "Baseball field, 7323 University Ave (Lowell Street access)",
+    access: ["Key PF opens the Lowell Street gate.", "Have someone meet the ambulance at the access gate on Lowell."],
+    aed: "Front office / gym foyer (Key FK5)",
+    directions: "Lowell Street → gate at the multi-purpose courts leads to both home and visitor sides; the gate gives access down the right field line.",
+    meet: "Gate on Lowell" },
+  { id: "softball", name: "Softball",
+    location: "Softball field, 7323 University Ave (access on Highlander Way)",
+    access: ["Key PF opens the softball field.", "Have someone meet the ambulance at the corner of Highlander Way and Lowell."],
+    aed: "Softball storage shed (Key F8)",
+    directions: "Highlander Way → gates on both the home and visitor sides lead to the field.",
+    meet: "Corner of Highlander Way and Lowell" },
+  { id: "tennis", name: "Tennis",
+    location: "Tennis courts, 7323 University Ave (access on Highlander Way)",
+    access: ["Key PF opens the tennis court complex.", "Have someone meet the ambulance at the corner of Highlander Way and Lowell."],
+    aed: "Softball storage shed (Key F8)",
+    directions: "Highlander Way → gates by the tennis office lead to all courts.",
+    meet: "Corner of Highlander Way and Lowell" },
+  { id: "lower", name: "Lower Fields",
+    location: "Lower fields, 7323 University Ave (Lowell Street access gate)",
+    access: ["The gate code (ask the athletic office) opens the Lowell Street gate by the JV softball field.", "Have someone meet the ambulance at the access gate on Lowell."],
+    aed: "Softball storage shed (Key F8)",
+    directions: "Lowell Street → gate at the multi-purpose courts leads to all lower fields.",
+    meet: "Gate on Lowell" },
+  { id: "pool", name: "Pool",
+    location: "Swimming pool, 7323 University Ave (student parking lot)",
+    access: ["Key F5 opens the parking lot gate.", "Have someone meet the ambulance at the top of the ramp or stairs and lead them to the pool."],
+    aed: "On the pool deck",
+    directions: "Lowell Street → student parking lot → gate at the top of the ramp leads to the pool.",
+    meet: "Top of the ramp in the student parking lot" },
+  { id: "offsite", name: "Away / Off-site",
+    location: "Know the address and major cross streets before the event starts.",
+    access: ["Get the host site's medical staff contact information before the event.", "Call 911 for the local fire department."],
+    aed: "Ask the host site where their AED is before the event.",
+    directions: "Have directions and entrances written down before the event.",
+    meet: "Pick a meeting spot before the event starts." }
+];
+/* ===== end of edit area ===== */
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const chips = document.getElementById("chips"), box = document.getElementById("site");
+chips.innerHTML = SITES.map(s => `<button type="button" data-id="${s.id}" aria-pressed="false">${esc(s.name)}</button>`).join("");
+function show(id) {
+  const s = SITES.find(x => x.id === id);
+  chips.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.id === id)));
+  if (!s) { box.innerHTML = `<p class="muted" style="margin:10px 0 0">Tap your site for its location, ambulance access and nearest AED.</p>`; return; }
+  box.innerHTML = `<h3>${esc(s.name)}</h3>
+    <div class="alert"><b>Meet EMS:</b> ${esc(s.meet)}</div>
+    <dl>
+      <dt>Tell 911 (location)</dt><dd>${esc(s.location)}</dd>
+      <dt>Directions</dt><dd>${esc(s.directions)}</dd>
+      <dt>Nearest AED</dt><dd>${esc(s.aed)}</dd>
+      <dt>Ambulance access</dt><dd><ul>${s.access.map(a => `<li>${esc(a)}</li>`).join("")}</ul></dd>
+    </dl>`;
+}
+chips.onclick = e => { const b = e.target.closest("button"); if (!b) return; history.replaceState(null, "", "#" + b.dataset.id); show(b.dataset.id); };
+show(location.hash.slice(1));
+</script>
+</body>
+</html>
