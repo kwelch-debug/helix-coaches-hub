@@ -34,6 +34,7 @@ const HUB = {
 
   /* ── 1. QUICK LINKS (the four buttons under the header) ───────────── */
   quickLinks: [
+    { label: "Emergency Action Plan", url: "eap.html", cls: "red" },   // red, full-width button
     { label: "Home Campus",      url: "https://www.cifsdshome.org/reports/team-roster" },
     { label: "Bus Request",      url: "bus.html" },
     { label: "Submit Schedule",  url: "schedule.html" },
@@ -272,6 +273,7 @@ header.top{
 .quick a,.quick span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:6px 4px;border-radius:10px;
   background:rgba(255,255,255,.14);color:#fff;text-decoration:none;font-size:13px;font-weight:600;line-height:1.2;border:1px solid rgba(255,255,255,.25)}
 .quick span{opacity:.6;border-style:dashed;flex-direction:column}
+.quick a.red{grid-column:1/-1;background:#C8102E;border-color:#C8102E;font-size:15px;font-weight:800}
 .quick span small{font-weight:400;font-size:10px}
 .search{max-width:760px;margin:10px auto 0;position:relative}
 .search input{width:100%;font-size:16px;padding:10px 12px;border-radius:10px;border:0;background:#fff;color:#16201D}
@@ -764,7 +766,7 @@ footer .tag{font-weight:800;color:var(--green-2);letter-spacing:1px;font-size:13
 
   /* Quick links */
   $("#quick").innerHTML = HUB.quickLinks.map(q => q.url
-    ? `<a href="${esc(q.url)}">${esc(q.label)}</a>`
+    ? `<a href="${esc(q.url)}"${q.cls ? ` class="${esc(q.cls)}"` : ""}>${esc(q.label)}</a>`
     : `<span>${esc(q.label)}<small>coming soon</small></span>`).join("");
 
   /* Coming up */
