@@ -1,65 +1,5 @@
 [
  {
-  "date": "2026-12-05",
-  "time": "6:00 PM",
-  "team": "Boys Basketball",
-  "level": "Varsity",
-  "opponent": "Mission Bay",
-  "homeAway": "Away",
-  "location": "Victory Christian",
-  "id": "4932228@mmboltapi.azurewebsites.net|2026-12-05"
- },
- {
-  "date": "2026-12-05",
-  "time": "9:00 AM",
-  "team": "Boys Basketball",
-  "level": "JV",
-  "opponent": "Victory Christian",
-  "homeAway": "Away",
-  "location": "Victory Christian",
-  "id": "4932249@mmboltapi.azurewebsites.net|2026-12-05"
- },
- {
-  "date": "2026-12-05",
-  "time": "11:00 AM",
-  "team": "Boys Soccer",
-  "level": "JV",
-  "opponent": "La Costa Canyon",
-  "homeAway": "Home",
-  "location": "Benton Hart Stadium",
-  "id": "5023178@mmboltapi.azurewebsites.net|2026-12-05"
- },
- {
-  "date": "2026-12-05",
-  "time": "3:00 PM",
-  "team": "Boys Soccer",
-  "level": "JV",
-  "opponent": "Olympian",
-  "homeAway": "Home",
-  "location": "Benton Hart Stadium",
-  "id": "5023179@mmboltapi.azurewebsites.net|2026-12-05"
- },
- {
-  "date": "2026-12-05",
-  "time": "",
-  "team": "Girls Basketball",
-  "level": "Varsity",
-  "opponent": "Alumni Game",
-  "homeAway": "Home",
-  "location": "Helix High School",
-  "id": "4970859@mmboltapi.azurewebsites.net|2026-12-05"
- },
- {
-  "date": "2026-12-05",
-  "time": "9:00 AM",
-  "team": "Girls Soccer",
-  "level": "Novice",
-  "opponent": "Granite Hills",
-  "homeAway": "Away",
-  "location": "Granite Hills",
-  "id": "4932314@mmboltapi.azurewebsites.net|2026-12-05"
- },
- {
   "date": "2026-12-07",
   "time": "7:30 PM",
   "team": "Boys Soccer",
@@ -788,5 +728,25 @@
   "homeAway": "Home",
   "location": "Benton Hart Stadium",
   "id": "4932287@mmboltapi.azurewebsites.net|2027-01-04"
+ },
+ {
+  "date": "2027-01-05",
+  "time": "6:00 PM",
+  "team": "Girls Water Polo",
+  "level": "Varsity",
+  "opponent": "Mission Bay",
+  "homeAway": "Away",
+  "location": "Standley Aquatic Center",
+  "id": "4932389@mmboltapi.azurewebsites.net|2027-01-05"
+ },
+ {
+  "date": "2027-01-05",
+  "time": "7:00 PM",
+  "team": "Girls Water Polo",
+  "level": "JV",
+  "opponent": "Mission Bay",
+  "homeAway": "Away",
+  "location": "Standley Aquatic Center",
+  "id": "4932373@mmboltapi.azurewebsites.net|2027-01-05"
  }
 ]
