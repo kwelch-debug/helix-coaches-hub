@@ -1,6 +1,16 @@
 [
  {
   "date": "2026-12-07",
+  "time": "4:30 PM",
+  "team": "Boys Green Basketball",
+  "level": "Freshman",
+  "opponent": "Bonita Vist",
+  "homeAway": "Home",
+  "location": "Helix",
+  "id": "5033274@mmboltapi.azurewebsites.net|2026-12-07"
+ },
+ {
+  "date": "2026-12-07",
   "time": "7:30 PM",
   "team": "Boys Soccer",
   "level": "Freshman",
@@ -8,6 +18,26 @@
   "homeAway": "Away",
   "location": "Hilltop High School",
   "id": "4981869@mmboltapi.azurewebsites.net|2026-12-07"
+ },
+ {
+  "date": "2026-12-07",
+  "time": "6:30 PM",
+  "team": "Girls Basketball",
+  "level": "Varsity",
+  "opponent": "La Costa Canyon",
+  "homeAway": "Away",
+  "location": "La Costa Canyon High School",
+  "id": "4970860@mmboltapi.azurewebsites.net|2026-12-07"
+ },
+ {
+  "date": "2026-12-07",
+  "time": "5:00 PM",
+  "team": "Girls Basketball",
+  "level": "JV",
+  "opponent": "La Costa Canyon",
+  "homeAway": "Away",
+  "location": "La Costa Canyon High School",
+  "id": "4973172@mmboltapi.azurewebsites.net|2026-12-07"
  },
  {
   "date": "2026-12-08",
@@ -28,26 +58,6 @@
   "homeAway": "Home",
   "location": "Helix Gym",
   "id": "4932250@mmboltapi.azurewebsites.net|2026-12-08"
- },
- {
-  "date": "2026-12-08",
-  "time": "6:30 PM",
-  "team": "Girls Basketball",
-  "level": "Varsity",
-  "opponent": "La Costa Canyon",
-  "homeAway": "Away",
-  "location": "La Costa Canyon High School",
-  "id": "4970860@mmboltapi.azurewebsites.net|2026-12-08"
- },
- {
-  "date": "2026-12-08",
-  "time": "5:00 PM",
-  "team": "Girls Basketball",
-  "level": "JV",
-  "opponent": "La Costa Canyon",
-  "homeAway": "Away",
-  "location": "La Costa Canyon High School",
-  "id": "4973172@mmboltapi.azurewebsites.net|2026-12-08"
  },
  {
   "date": "2026-12-08",
@@ -98,26 +108,6 @@
   "homeAway": "Home",
   "location": "Benton Hart Stadium",
   "id": "4932299@mmboltapi.azurewebsites.net|2026-12-09"
- },
- {
-  "date": "2026-12-10",
-  "time": "5:00 PM",
-  "team": "Boys Basketball",
-  "level": "JV",
-  "opponent": "Mater Dei Catholic",
-  "homeAway": "Away",
-  "location": "Mater Dei Catholic High School",
-  "id": "5017904@mmboltapi.azurewebsites.net|2026-12-10"
- },
- {
-  "date": "2026-12-10",
-  "time": "3:30 PM",
-  "team": "Boys Green Basketball",
-  "level": "Freshman",
-  "opponent": "Mater Dei Catholic",
-  "homeAway": "Away",
-  "location": "Mater Dei Catholic High School",
-  "id": "5017907@mmboltapi.azurewebsites.net|2026-12-10"
  },
  {
   "date": "2026-12-10",
@@ -297,7 +287,7 @@
   "opponent": "Lincoln",
   "homeAway": "Home",
   "location": "Helix Gym",
-  "id": "4932251@mmboltapi.azurewebsites.net|2026-12-15"
+  "id": "5017904@mmboltapi.azurewebsites.net|2026-12-15"
  },
  {
   "date": "2026-12-15",
@@ -388,6 +378,26 @@
   "homeAway": "Away",
   "location": "Sweetwater High School",
   "id": "4932230@mmboltapi.azurewebsites.net|2026-12-18"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "5:00 PM",
+  "team": "Boys Basketball",
+  "level": "JV",
+  "opponent": "Mater Dei Catholic",
+  "homeAway": "Away",
+  "location": "Mater Dei",
+  "id": "4932251@mmboltapi.azurewebsites.net|2026-12-18"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "3:30 PM",
+  "team": "Boys Green Basketball",
+  "level": "Freshman",
+  "opponent": "Mater Dei Catholic",
+  "homeAway": "Away",
+  "location": "Mater Dei Catholic High School",
+  "id": "5017907@mmboltapi.azurewebsites.net|2026-12-18"
  },
  {
   "date": "2026-12-18",
@@ -748,5 +758,115 @@
   "homeAway": "Away",
   "location": "Standley Aquatic Center",
   "id": "4932373@mmboltapi.azurewebsites.net|2027-01-05"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "7:00 PM",
+  "team": "Boys Basketball",
+  "level": "Varsity",
+  "opponent": "Patrick Henry",
+  "homeAway": "Home",
+  "location": "Helix Gym",
+  "id": "4932232@mmboltapi.azurewebsites.net|2027-01-06"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "5:30 PM",
+  "team": "Boys Basketball",
+  "level": "JV",
+  "opponent": "Patrick Henry",
+  "homeAway": "Home",
+  "location": "Helix Gym",
+  "id": "4932252@mmboltapi.azurewebsites.net|2027-01-06"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "7:00 PM",
+  "team": "Boys Soccer",
+  "level": "Varsity",
+  "opponent": "Orange Glen",
+  "homeAway": "Home",
+  "location": "Benton Hart Stadium",
+  "id": "4932340@mmboltapi.azurewebsites.net|2027-01-06"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "5:00 PM",
+  "team": "Boys Soccer",
+  "level": "JV",
+  "opponent": "Orange Glen",
+  "homeAway": "Home",
+  "location": "Benton Hart Stadium",
+  "id": "4932325@mmboltapi.azurewebsites.net|2027-01-06"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "6:00 PM",
+  "team": "Boys Soccer",
+  "level": "Freshman",
+  "opponent": "Sweetwater",
+  "homeAway": "Away",
+  "location": "Sweetwater HS",
+  "id": "5017617@mmboltapi.azurewebsites.net|2027-01-06"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "6:30 PM",
+  "team": "Girls Basketball",
+  "level": "Varsity",
+  "opponent": "Del Norte",
+  "homeAway": "Away",
+  "location": "Del Norte High School",
+  "id": "4970868@mmboltapi.azurewebsites.net|2027-01-06"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "5:00 PM",
+  "team": "Girls Basketball",
+  "level": "JV",
+  "opponent": "Del Norte",
+  "homeAway": "Away",
+  "location": "Del Norte High School",
+  "id": "4973179@mmboltapi.azurewebsites.net|2027-01-06"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "6:00 PM",
+  "team": "Girls Soccer",
+  "level": "Varsity",
+  "opponent": "University City",
+  "homeAway": "Away",
+  "location": "University City",
+  "id": "4932304@mmboltapi.azurewebsites.net|2027-01-06"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "4:00 PM",
+  "team": "Girls Soccer",
+  "level": "JV",
+  "opponent": "University City",
+  "homeAway": "Away",
+  "location": "University City",
+  "id": "4932288@mmboltapi.azurewebsites.net|2027-01-06"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "6:00 PM",
+  "team": "Girls Water Polo",
+  "level": "Varsity",
+  "opponent": "Granite Hills",
+  "homeAway": "Away",
+  "location": "Granite Hills",
+  "id": "4932390@mmboltapi.azurewebsites.net|2027-01-06"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "5:00 PM",
+  "team": "Girls Water Polo",
+  "level": "JV",
+  "opponent": "Granite Hills",
+  "homeAway": "Away",
+  "location": "Granite Hills",
+  "id": "4932374@mmboltapi.azurewebsites.net|2027-01-06"
  }
 ]
