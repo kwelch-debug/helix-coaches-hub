@@ -1,45 +1,5 @@
 [
  {
-  "date": "2026-12-07",
-  "time": "4:30 PM",
-  "team": "Boys Green Basketball",
-  "level": "Freshman",
-  "opponent": "Bonita Vist",
-  "homeAway": "Home",
-  "location": "Helix",
-  "id": "5033274@mmboltapi.azurewebsites.net|2026-12-07"
- },
- {
-  "date": "2026-12-07",
-  "time": "7:30 PM",
-  "team": "Boys Soccer",
-  "level": "Freshman",
-  "opponent": "Hilltop",
-  "homeAway": "Away",
-  "location": "Hilltop High School",
-  "id": "4981869@mmboltapi.azurewebsites.net|2026-12-07"
- },
- {
-  "date": "2026-12-07",
-  "time": "6:30 PM",
-  "team": "Girls Basketball",
-  "level": "Varsity",
-  "opponent": "La Costa Canyon",
-  "homeAway": "Away",
-  "location": "La Costa Canyon High School",
-  "id": "4970860@mmboltapi.azurewebsites.net|2026-12-07"
- },
- {
-  "date": "2026-12-07",
-  "time": "5:00 PM",
-  "team": "Girls Basketball",
-  "level": "JV",
-  "opponent": "La Costa Canyon",
-  "homeAway": "Away",
-  "location": "La Costa Canyon High School",
-  "id": "4973172@mmboltapi.azurewebsites.net|2026-12-07"
- },
- {
   "date": "2026-12-08",
   "time": "7:30 PM",
   "team": "Boys Basketball",
