@@ -1,45 +1,5 @@
 [
  {
-  "date": "2026-12-08",
-  "time": "7:30 PM",
-  "team": "Boys Basketball",
-  "level": "Varsity",
-  "opponent": "Bonita Vista",
-  "homeAway": "Home",
-  "location": "Helix Gym",
-  "id": "4932229@mmboltapi.azurewebsites.net|2026-12-08"
- },
- {
-  "date": "2026-12-08",
-  "time": "6:00 PM",
-  "team": "Boys Basketball",
-  "level": "JV",
-  "opponent": "Bonita Vista",
-  "homeAway": "Home",
-  "location": "Helix Gym",
-  "id": "4932250@mmboltapi.azurewebsites.net|2026-12-08"
- },
- {
-  "date": "2026-12-08",
-  "time": "5:30 PM",
-  "team": "Girls Water Polo",
-  "level": "Varsity",
-  "opponent": "Mt. Carmel",
-  "homeAway": "Away",
-  "location": "Mt. Carmel",
-  "id": "4932385@mmboltapi.azurewebsites.net|2026-12-08"
- },
- {
-  "date": "2026-12-08",
-  "time": "4:30 PM",
-  "team": "Girls Water Polo",
-  "level": "JV",
-  "opponent": "Mt. Carmel",
-  "homeAway": "Away",
-  "location": "Mt. Carmel",
-  "id": "4932369@mmboltapi.azurewebsites.net|2026-12-08"
- },
- {
   "date": "2026-12-09",
   "time": "6:00 PM",
   "team": "Boys Soccer",
