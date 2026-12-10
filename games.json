@@ -808,5 +808,35 @@
   "homeAway": "Away",
   "location": "Grossmont",
   "id": "4932375@mmboltapi.azurewebsites.net|2027-01-08"
+ },
+ {
+  "date": "2027-01-09",
+  "time": "9:00 AM",
+  "team": "Girls Soccer",
+  "level": "Novice",
+  "opponent": "Grossmont",
+  "homeAway": "Away",
+  "location": "Grossmont",
+  "id": "4932316@mmboltapi.azurewebsites.net|2027-01-09"
+ },
+ {
+  "date": "2027-01-09",
+  "time": "9:00 AM",
+  "team": "Girls Wrestling",
+  "level": "Varsity",
+  "opponent": "Queen of the Highlands",
+  "homeAway": "Home",
+  "location": "Helix High School",
+  "id": "4941246@mmboltapi.azurewebsites.net|2027-01-09"
+ },
+ {
+  "date": "2027-01-09",
+  "time": "9:00 AM",
+  "team": "Girls Wrestling",
+  "level": "Novice",
+  "opponent": "Queen of the Highlands",
+  "homeAway": "Home",
+  "location": "Helix High School",
+  "id": "4943295@mmboltapi.azurewebsites.net|2027-01-09"
  }
 ]
