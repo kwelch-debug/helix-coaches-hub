@@ -788,5 +788,55 @@
   "homeAway": "Away",
   "location": "Granite Hills",
   "id": "4932374@mmboltapi.azurewebsites.net|2027-01-06"
+ },
+ {
+  "date": "2027-01-08",
+  "time": "6:00 PM",
+  "team": "Boys Soccer",
+  "level": "Varsity",
+  "opponent": "Point Loma",
+  "homeAway": "Away",
+  "location": "Point Loma",
+  "id": "4932341@mmboltapi.azurewebsites.net|2027-01-08"
+ },
+ {
+  "date": "2027-01-08",
+  "time": "7:00 PM",
+  "team": "Girls Basketball",
+  "level": "Varsity",
+  "opponent": "Central High School",
+  "homeAway": "Away",
+  "location": "Central High School",
+  "id": "4970869@mmboltapi.azurewebsites.net|2027-01-08"
+ },
+ {
+  "date": "2027-01-08",
+  "time": "5:30 PM",
+  "team": "Girls Basketball",
+  "level": "JV",
+  "opponent": "Central",
+  "homeAway": "Away",
+  "location": "Central High School",
+  "id": "4973180@mmboltapi.azurewebsites.net|2027-01-08"
+ },
+ {
+  "date": "2027-01-08",
+  "time": "6:00 PM",
+  "team": "Girls Water Polo",
+  "level": "Varsity",
+  "opponent": "Grossmont",
+  "homeAway": "Away",
+  "location": "Grossmont",
+  "id": "4932391@mmboltapi.azurewebsites.net|2027-01-08"
+ },
+ {
+  "date": "2027-01-08",
+  "time": "5:00 PM",
+  "team": "Girls Water Polo",
+  "level": "JV",
+  "opponent": "Grossmont",
+  "homeAway": "Away",
+  "location": "Grossmont",
+  "id": "4932375@mmboltapi.azurewebsites.net|2027-01-08"
  }
 ]
