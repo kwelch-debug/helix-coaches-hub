@@ -291,6 +291,16 @@
  },
  {
   "date": "2026-12-18",
+  "time": "3:30 PM",
+  "team": "Girls Basketball",
+  "level": "Freshman",
+  "opponent": "Patrick Henry",
+  "homeAway": "Home",
+  "location": "Helix High School",
+  "id": "5038186@mmboltapi.azurewebsites.net|2026-12-18"
+ },
+ {
+  "date": "2026-12-18",
   "time": "5:00 PM",
   "team": "Girls Water Polo",
   "level": "Varsity",
@@ -588,6 +598,16 @@
   "homeAway": "Home",
   "location": "Benton Hart Stadium",
   "id": "4932287@mmboltapi.azurewebsites.net|2027-01-04"
+ },
+ {
+  "date": "2027-01-05",
+  "time": "3:30 PM",
+  "team": "Girls Basketball",
+  "level": "Freshman",
+  "opponent": "Olympian",
+  "homeAway": "Home",
+  "location": "Helix High School",
+  "id": "5038187@mmboltapi.azurewebsites.net|2027-01-05"
  },
  {
   "date": "2027-01-05",
