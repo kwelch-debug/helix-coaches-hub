@@ -1,35 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "time": "5:00 PM",
-  "team": "Boys Soccer",
-  "level": "Varsity",
-  "opponent": "La Costa Canyon",
-  "homeAway": "Home",
-  "location": "Benton Hart Stadium",
-  "id": "5023176@mmboltapi.azurewebsites.net|2026-12-12"
- },
- {
-  "date": "2026-12-12",
-  "time": "9:00 AM",
-  "team": "Boys Soccer",
-  "level": "JV",
-  "opponent": "Rancho Bernardo",
-  "homeAway": "Home",
-  "location": "Benton Hart Stadium",
-  "id": "5023180@mmboltapi.azurewebsites.net|2026-12-12"
- },
- {
-  "date": "2026-12-12",
-  "time": "10:00 AM",
-  "team": "Boys Soccer",
-  "level": "Freshman",
-  "opponent": "Mater Dei Catholic",
-  "homeAway": "Home",
-  "location": "Helix High School",
-  "id": "4981870@mmboltapi.azurewebsites.net|2026-12-12"
- },
- {
   "date": "2026-12-14",
   "time": "6:00 PM",
   "team": "Boys Soccer",
