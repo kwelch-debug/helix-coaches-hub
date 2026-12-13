@@ -738,5 +738,75 @@
   "homeAway": "Home",
   "location": "Helix High School",
   "id": "4943295@mmboltapi.azurewebsites.net|2027-01-09"
+ },
+ {
+  "date": "2027-01-12",
+  "time": "6:30 PM",
+  "team": "Boys Basketball",
+  "level": "Varsity",
+  "opponent": "Steele Canyon",
+  "homeAway": "Home",
+  "location": "Helix Gym",
+  "id": "4932233@mmboltapi.azurewebsites.net|2027-01-12"
+ },
+ {
+  "date": "2027-01-12",
+  "time": "5:00 PM",
+  "team": "Boys Basketball",
+  "level": "JV",
+  "opponent": "Steele Canyon",
+  "homeAway": "Home",
+  "location": "Helix Gym",
+  "id": "4932253@mmboltapi.azurewebsites.net|2027-01-12"
+ },
+ {
+  "date": "2027-01-12",
+  "time": "7:00 PM",
+  "team": "Boys Soccer",
+  "level": "Varsity",
+  "opponent": "Scripps Ranch",
+  "homeAway": "Away",
+  "location": "Scripps Ranch",
+  "id": "4932342@mmboltapi.azurewebsites.net|2027-01-12"
+ },
+ {
+  "date": "2027-01-12",
+  "time": "4:00 PM",
+  "team": "Boys Soccer",
+  "level": "JV",
+  "opponent": "Scripps Ranch",
+  "homeAway": "Away",
+  "location": "Scripps Ranch",
+  "id": "4932327@mmboltapi.azurewebsites.net|2027-01-12"
+ },
+ {
+  "date": "2027-01-12",
+  "time": "7:00 PM",
+  "team": "Boys Soccer",
+  "level": "Freshman",
+  "opponent": "Otay Ranch",
+  "homeAway": "Away",
+  "location": "Otay Ranch High School",
+  "id": "4981876@mmboltapi.azurewebsites.net|2027-01-12"
+ },
+ {
+  "date": "2027-01-12",
+  "time": "6:30 PM",
+  "team": "Girls Basketball",
+  "level": "Varsity",
+  "opponent": "El Capitan",
+  "homeAway": "Away",
+  "location": "El Capitan High School",
+  "id": "4970955@mmboltapi.azurewebsites.net|2027-01-12"
+ },
+ {
+  "date": "2027-01-12",
+  "time": "5:00 PM",
+  "team": "Girls Basketball",
+  "level": "JV",
+  "opponent": "El Capitan",
+  "homeAway": "Away",
+  "location": "El Capitan High School",
+  "id": "4970964@mmboltapi.azurewebsites.net|2027-01-12"
  }
 ]
