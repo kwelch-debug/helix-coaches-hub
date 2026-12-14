@@ -808,5 +808,45 @@
   "homeAway": "Away",
   "location": "El Capitan High School",
   "id": "4970964@mmboltapi.azurewebsites.net|2027-01-12"
+ },
+ {
+  "date": "2027-01-13",
+  "time": "7:00 PM",
+  "team": "Girls Soccer",
+  "level": "Varsity",
+  "opponent": "Steele Canyon",
+  "homeAway": "Home",
+  "location": "Benton Hart Stadium",
+  "id": "4932305@mmboltapi.azurewebsites.net|2027-01-13"
+ },
+ {
+  "date": "2027-01-13",
+  "time": "5:00 PM",
+  "team": "Girls Soccer",
+  "level": "JV",
+  "opponent": "Steele Canyon",
+  "homeAway": "Home",
+  "location": "Benton Hart Stadium",
+  "id": "4932289@mmboltapi.azurewebsites.net|2027-01-13"
+ },
+ {
+  "date": "2027-01-13",
+  "time": "5:00 PM",
+  "team": "Girls Water Polo",
+  "level": "Varsity",
+  "opponent": "Torrey Pines",
+  "homeAway": "Away",
+  "location": "Torrey Pines",
+  "id": "4932392@mmboltapi.azurewebsites.net|2027-01-13"
+ },
+ {
+  "date": "2027-01-13",
+  "time": "4:00 PM",
+  "team": "Girls Water Polo",
+  "level": "JV",
+  "opponent": "Torrey Pines",
+  "homeAway": "Away",
+  "location": "Torrey Pines",
+  "id": "4932376@mmboltapi.azurewebsites.net|2027-01-13"
  }
 ]
