@@ -1,55 +1,5 @@
 [
  {
-  "date": "2026-12-14",
-  "time": "6:00 PM",
-  "team": "Boys Soccer",
-  "level": "Varsity",
-  "opponent": "Otay Ranch",
-  "homeAway": "Home",
-  "location": "Benton Hart Stadium",
-  "id": "4932338@mmboltapi.azurewebsites.net|2026-12-14"
- },
- {
-  "date": "2026-12-14",
-  "time": "4:00 PM",
-  "team": "Boys Soccer",
-  "level": "JV",
-  "opponent": "Otay Ranch",
-  "homeAway": "Home",
-  "location": "Benton Hart Stadium",
-  "id": "4932323@mmboltapi.azurewebsites.net|2026-12-14"
- },
- {
-  "date": "2026-12-14",
-  "time": "7:00 PM",
-  "team": "Boys Soccer",
-  "level": "Freshman",
-  "opponent": "Scripps Ranch",
-  "homeAway": "Home",
-  "location": "Helix High School",
-  "id": "4981871@mmboltapi.azurewebsites.net|2026-12-14"
- },
- {
-  "date": "2026-12-14",
-  "time": "6:00 PM",
-  "team": "Girls Basketball",
-  "level": "Varsity",
-  "opponent": "Mount Miguel",
-  "homeAway": "Home",
-  "location": "Helix High School",
-  "id": "4970863@mmboltapi.azurewebsites.net|2026-12-14"
- },
- {
-  "date": "2026-12-14",
-  "time": "4:30 PM",
-  "team": "Girls Basketball",
-  "level": "JV",
-  "opponent": "Mount Miguel",
-  "homeAway": "Home",
-  "location": "Helix High School",
-  "id": "4973175@mmboltapi.azurewebsites.net|2026-12-14"
- },
- {
   "date": "2026-12-15",
   "time": "6:00 PM",
   "team": "Boys Basketball",
@@ -91,16 +41,6 @@
  },
  {
   "date": "2026-12-15",
-  "time": "4:00 PM",
-  "team": "Girls Soccer",
-  "level": "JV",
-  "opponent": "Torrey Pines",
-  "homeAway": "Away",
-  "location": "Torrey Pines",
-  "id": "4932284@mmboltapi.azurewebsites.net|2026-12-15"
- },
- {
-  "date": "2026-12-15",
   "time": "6:00 PM",
   "team": "Girls Water Polo",
   "level": "Varsity",
@@ -128,16 +68,6 @@
   "homeAway": "Home",
   "location": "Benton Hart Stadium",
   "id": "4932301@mmboltapi.azurewebsites.net|2026-12-16"
- },
- {
-  "date": "2026-12-16",
-  "time": "7:00 PM",
-  "team": "Girls Soccer",
-  "level": "JV",
-  "opponent": "Mater Dei",
-  "homeAway": "Home",
-  "location": "Benton Hart Stadium",
-  "id": "4932285@mmboltapi.azurewebsites.net|2026-12-16"
  },
  {
   "date": "2026-12-18",
