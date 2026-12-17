@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-12-16",
-  "time": "5:00 PM",
-  "team": "Girls Soccer",
-  "level": "Varsity",
-  "opponent": "Mater Dei",
-  "homeAway": "Home",
-  "location": "Benton Hart Stadium",
-  "id": "4932301@mmboltapi.azurewebsites.net|2026-12-16"
- },
- {
   "date": "2026-12-18",
   "time": "6:30 PM",
   "team": "Boys Basketball",
@@ -808,5 +798,55 @@
   "homeAway": "Home",
   "location": "Benton Hart Stadium",
   "id": "4932290@mmboltapi.azurewebsites.net|2027-01-15"
+ },
+ {
+  "date": "2027-01-16",
+  "time": "3:00 PM",
+  "team": "Boys Basketball",
+  "level": "Varsity",
+  "opponent": "San Diego",
+  "homeAway": "Away",
+  "location": "Lincoln HS",
+  "id": "4932235@mmboltapi.azurewebsites.net|2027-01-16"
+ },
+ {
+  "date": "2027-01-16",
+  "time": "1:30 PM",
+  "team": "Boys Basketball",
+  "level": "JV",
+  "opponent": "San Diego",
+  "homeAway": "Away",
+  "location": "Lincoln HS",
+  "id": "4932255@mmboltapi.azurewebsites.net|2027-01-16"
+ },
+ {
+  "date": "2027-01-16",
+  "time": "10:00 AM",
+  "team": "Boys Soccer",
+  "level": "Freshman",
+  "opponent": "Mater Dei Catholic",
+  "homeAway": "Away",
+  "location": "Mater Dei Catholic",
+  "id": "4981877@mmboltapi.azurewebsites.net|2027-01-16"
+ },
+ {
+  "date": "2027-01-16",
+  "time": "9:00 AM",
+  "team": "Girls Soccer",
+  "level": "Novice",
+  "opponent": "Our Lady of Peace",
+  "homeAway": "Home",
+  "location": "Benton Hart Stadium",
+  "id": "4932317@mmboltapi.azurewebsites.net|2027-01-16"
+ },
+ {
+  "date": "2027-01-16",
+  "time": "9:00 AM",
+  "team": "Girls Wrestling",
+  "level": "Varsity",
+  "opponent": "Queen of the Realm",
+  "homeAway": "Away",
+  "location": "San Marcos High School",
+  "id": "4941248@mmboltapi.azurewebsites.net|2027-01-16"
  }
 ]
