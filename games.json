@@ -121,6 +121,36 @@
  },
  {
   "date": "2026-12-26",
+  "time": "11:00 AM",
+  "team": "Boys Basketball",
+  "level": "Varsity",
+  "opponent": "St. Anthony",
+  "homeAway": "Away",
+  "location": "Carsbad HS",
+  "id": "5047700@mmboltapi.azurewebsites.net|2026-12-26"
+ },
+ {
+  "date": "2026-12-26",
+  "time": "11:00 AM",
+  "team": "Boys Basketball",
+  "level": "Varsity",
+  "opponent": "St. Anthony",
+  "homeAway": "Away",
+  "location": "Carsbad HS",
+  "id": "5047701@mmboltapi.azurewebsites.net|2026-12-26"
+ },
+ {
+  "date": "2026-12-26",
+  "time": "11:00 AM",
+  "team": "Boys Basketball",
+  "level": "Varsity",
+  "opponent": "St. Anthony",
+  "homeAway": "Away",
+  "location": "Carsbad HS",
+  "id": "5047702@mmboltapi.azurewebsites.net|2026-12-26"
+ },
+ {
+  "date": "2026-12-26",
   "time": "4:30 PM",
   "team": "Boys Basketball",
   "level": "JV",
