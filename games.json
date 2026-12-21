@@ -134,7 +134,7 @@
   "time": "9:00 AM",
   "team": "Girls Basketball",
   "level": "JV",
-  "opponent": "Chuka Vista HS",
+  "opponent": "Chula Vista HS",
   "homeAway": "Away",
   "location": "Montgomery HS",
   "id": "5014213@mmboltapi.azurewebsites.net|2026-12-26"
@@ -178,16 +178,6 @@
   "homeAway": "Away",
   "location": "Crawford HS",
   "id": "5014457@mmboltapi.azurewebsites.net|2026-12-29"
- },
- {
-  "date": "2026-12-29",
-  "time": "12:00 PM",
-  "team": "Girls Basketball",
-  "level": "Varsity",
-  "opponent": "Lincoln HS",
-  "homeAway": "Away",
-  "location": "Montgomery High School",
-  "id": "5014206@mmboltapi.azurewebsites.net|2026-12-29"
  },
  {
   "date": "2026-12-29",
@@ -798,5 +788,55 @@
   "homeAway": "Home",
   "location": "Helix High School",
   "id": "4970966@mmboltapi.azurewebsites.net|2027-01-19"
+ },
+ {
+  "date": "2027-01-20",
+  "time": "5:00 PM",
+  "team": "Boys Soccer",
+  "level": "Varsity",
+  "opponent": "Santana",
+  "homeAway": "Away",
+  "location": "Santana",
+  "id": "4932344@mmboltapi.azurewebsites.net|2027-01-20"
+ },
+ {
+  "date": "2027-01-20",
+  "time": "7:00 PM",
+  "team": "Boys Soccer",
+  "level": "JV",
+  "opponent": "Santana",
+  "homeAway": "Away",
+  "location": "Santana",
+  "id": "4932329@mmboltapi.azurewebsites.net|2027-01-20"
+ },
+ {
+  "date": "2027-01-20",
+  "time": "7:00 PM",
+  "team": "Boys Soccer",
+  "level": "Freshman",
+  "opponent": "Sweetwater",
+  "homeAway": "Home",
+  "location": "Helix",
+  "id": "5017619@mmboltapi.azurewebsites.net|2027-01-20"
+ },
+ {
+  "date": "2027-01-20",
+  "time": "6:00 PM",
+  "team": "Girls Water Polo",
+  "level": "Varsity",
+  "opponent": "Valhalla",
+  "homeAway": "Home",
+  "location": "Helix",
+  "id": "4932394@mmboltapi.azurewebsites.net|2027-01-20"
+ },
+ {
+  "date": "2027-01-20",
+  "time": "5:00 PM",
+  "team": "Girls Water Polo",
+  "level": "JV",
+  "opponent": "Valhalla",
+  "homeAway": "Home",
+  "location": "Helix",
+  "id": "4932378@mmboltapi.azurewebsites.net|2027-01-20"
  }
 ]
