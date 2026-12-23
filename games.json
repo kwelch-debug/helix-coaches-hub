@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-12-22",
-  "time": "6:30 PM",
-  "team": "Boys Basketball",
-  "level": "Varsity",
-  "opponent": "Grossmont",
-  "homeAway": "Away",
-  "location": "Sweetwater HS",
-  "id": "5050833@mmboltapi.azurewebsites.net|2026-12-22"
- },
- {
   "date": "2026-12-26",
   "time": "11:00 AM",
   "team": "Boys Basketball",
@@ -798,5 +788,65 @@
   "homeAway": "Home",
   "location": "Helix",
   "id": "4932379@mmboltapi.azurewebsites.net|2027-01-21"
+ },
+ {
+  "date": "2027-01-22",
+  "time": "7:00 PM",
+  "team": "Boys Basketball",
+  "level": "Varsity",
+  "opponent": "Monte Vista",
+  "homeAway": "Away",
+  "location": "Monte Vista",
+  "id": "4932237@mmboltapi.azurewebsites.net|2027-01-22"
+ },
+ {
+  "date": "2027-01-22",
+  "time": "6:30 PM",
+  "team": "Boys Basketball",
+  "level": "JV",
+  "opponent": "Monte Vista",
+  "homeAway": "Home",
+  "location": "Helix Gym",
+  "id": "4932257@mmboltapi.azurewebsites.net|2027-01-22"
+ },
+ {
+  "date": "2027-01-22",
+  "time": "7:00 PM",
+  "team": "Boys Soccer",
+  "level": "Varsity",
+  "opponent": "Grossmont",
+  "homeAway": "Home",
+  "location": "Benton Hart Stadium",
+  "id": "4932345@mmboltapi.azurewebsites.net|2027-01-22"
+ },
+ {
+  "date": "2027-01-22",
+  "time": "5:00 PM",
+  "team": "Boys Soccer",
+  "level": "JV",
+  "opponent": "Grossmont",
+  "homeAway": "Home",
+  "location": "Benton Hart Stadium",
+  "id": "4932330@mmboltapi.azurewebsites.net|2027-01-22"
+ },
+ {
+  "date": "2027-01-22",
+  "time": "7:00 PM",
+  "team": "Girls Soccer",
+  "level": "Varsity",
+  "opponent": "Granite Hills",
+  "homeAway": "Away",
+  "location": "Granite Hills",
+  "id": "4932307@mmboltapi.azurewebsites.net|2027-01-22"
+ },
+ {
+  "date": "2027-01-22",
+  "time": "5:00 PM",
+  "team": "Girls Soccer",
+  "level": "JV",
+  "opponent": "Granite Hills",
+  "homeAway": "Away",
+  "location": "Granite Hills",
+  "id": "4932291@mmboltapi.azurewebsites.net|2027-01-22"
  }
 ]
