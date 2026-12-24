@@ -848,5 +848,25 @@
   "homeAway": "Away",
   "location": "Granite Hills",
   "id": "4932291@mmboltapi.azurewebsites.net|2027-01-22"
+ },
+ {
+  "date": "2027-01-23",
+  "time": "10:00 AM",
+  "team": "Boys Soccer",
+  "level": "Freshman",
+  "opponent": "Bonita Vista Senior High School",
+  "homeAway": "Home",
+  "location": "Helix High School",
+  "id": "4981879@mmboltapi.azurewebsites.net|2027-01-23"
+ },
+ {
+  "date": "2027-01-23",
+  "time": "12:00 PM",
+  "team": "Girls Soccer",
+  "level": "Novice",
+  "opponent": "Granite Hills",
+  "homeAway": "Home",
+  "location": "Benton Hart Stadium",
+  "id": "4932318@mmboltapi.azurewebsites.net|2027-01-23"
  }
 ]
