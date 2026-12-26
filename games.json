@@ -868,5 +868,35 @@
   "homeAway": "Home",
   "location": "Benton Hart Stadium",
   "id": "4932318@mmboltapi.azurewebsites.net|2027-01-23"
+ },
+ {
+  "date": "2027-01-25",
+  "time": "7:00 PM",
+  "team": "Boys Soccer",
+  "level": "Freshman",
+  "opponent": "Granite Hills",
+  "homeAway": "Away",
+  "location": "Granite Hills High School",
+  "id": "4981880@mmboltapi.azurewebsites.net|2027-01-25"
+ },
+ {
+  "date": "2027-01-25",
+  "time": "6:00 PM",
+  "team": "Girls Water Polo",
+  "level": "Varsity",
+  "opponent": "San Marcos",
+  "homeAway": "Home",
+  "location": "Helix",
+  "id": "4982144@mmboltapi.azurewebsites.net|2027-01-25"
+ },
+ {
+  "date": "2027-01-25",
+  "time": "5:00 PM",
+  "team": "Girls Water Polo",
+  "level": "JV",
+  "opponent": "San Marcos",
+  "homeAway": "Home",
+  "location": "Helix",
+  "id": "4982145@mmboltapi.azurewebsites.net|2027-01-25"
  }
 ]
