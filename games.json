@@ -1,55 +1,5 @@
 [
  {
-  "date": "2026-12-26",
-  "time": "11:00 AM",
-  "team": "Boys Basketball",
-  "level": "Varsity",
-  "opponent": "St. Anthony",
-  "homeAway": "Away",
-  "location": "Carsbad HS",
-  "id": "5047702@mmboltapi.azurewebsites.net|2026-12-26"
- },
- {
-  "date": "2026-12-26",
-  "time": "4:30 PM",
-  "team": "Boys Basketball",
-  "level": "JV",
-  "opponent": "Del Lago Academy",
-  "homeAway": "Away",
-  "location": "Crawford HS",
-  "id": "5014455@mmboltapi.azurewebsites.net|2026-12-26"
- },
- {
-  "date": "2026-12-26",
-  "time": "4:30 PM",
-  "team": "Boys Green Basketball",
-  "level": "Freshman",
-  "opponent": "Mira Mesa",
-  "homeAway": "Away",
-  "location": "Morse",
-  "id": "4991744@mmboltapi.azurewebsites.net|2026-12-26"
- },
- {
-  "date": "2026-12-26",
-  "time": "1:30 PM",
-  "team": "Girls Basketball",
-  "level": "Varsity",
-  "opponent": "Montgomery HS",
-  "homeAway": "Away",
-  "location": "Montgomery High School",
-  "id": "4970866@mmboltapi.azurewebsites.net|2026-12-26"
- },
- {
-  "date": "2026-12-26",
-  "time": "9:00 AM",
-  "team": "Girls Basketball",
-  "level": "JV",
-  "opponent": "Chula Vista HS",
-  "homeAway": "Away",
-  "location": "Montgomery HS",
-  "id": "5014213@mmboltapi.azurewebsites.net|2026-12-26"
- },
- {
   "date": "2026-12-28",
   "time": "12:00 PM",
   "team": "Boys Basketball",
@@ -898,5 +848,25 @@
   "homeAway": "Home",
   "location": "Helix",
   "id": "4982145@mmboltapi.azurewebsites.net|2027-01-25"
+ },
+ {
+  "date": "2027-01-26",
+  "time": "6:30 PM",
+  "team": "Girls Basketball",
+  "level": "Varsity",
+  "opponent": "Santana",
+  "homeAway": "Home",
+  "location": "Helix High School",
+  "id": "4970958@mmboltapi.azurewebsites.net|2027-01-26"
+ },
+ {
+  "date": "2027-01-26",
+  "time": "5:00 PM",
+  "team": "Girls Basketball",
+  "level": "JV",
+  "opponent": "Santana",
+  "homeAway": "Home",
+  "location": "Helix High School",
+  "id": "4970967@mmboltapi.azurewebsites.net|2027-01-26"
  }
 ]
