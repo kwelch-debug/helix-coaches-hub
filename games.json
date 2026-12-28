@@ -868,5 +868,85 @@
   "homeAway": "Home",
   "location": "Helix High School",
   "id": "4970967@mmboltapi.azurewebsites.net|2027-01-26"
+ },
+ {
+  "date": "2027-01-27",
+  "time": "7:00 PM",
+  "team": "Boys Soccer",
+  "level": "Varsity",
+  "opponent": "Monte Vista",
+  "homeAway": "Away",
+  "location": "Monte Vista",
+  "id": "4932346@mmboltapi.azurewebsites.net|2027-01-27"
+ },
+ {
+  "date": "2027-01-27",
+  "time": "5:00 PM",
+  "team": "Boys Soccer",
+  "level": "JV",
+  "opponent": "Monte Vista",
+  "homeAway": "Away",
+  "location": "Monte Vista",
+  "id": "4932331@mmboltapi.azurewebsites.net|2027-01-27"
+ },
+ {
+  "date": "2027-01-27",
+  "time": "6:30 PM",
+  "team": "Girls Basketball",
+  "level": "Varsity",
+  "opponent": "University City",
+  "homeAway": "Home",
+  "location": "Helix High School",
+  "id": "4970871@mmboltapi.azurewebsites.net|2027-01-27"
+ },
+ {
+  "date": "2027-01-27",
+  "time": "5:00 PM",
+  "team": "Girls Basketball",
+  "level": "JV",
+  "opponent": "University City",
+  "homeAway": "Home",
+  "location": "Helix High School",
+  "id": "4973181@mmboltapi.azurewebsites.net|2027-01-27"
+ },
+ {
+  "date": "2027-01-27",
+  "time": "7:00 PM",
+  "team": "Girls Soccer",
+  "level": "Varsity",
+  "opponent": "Valhalla",
+  "homeAway": "Home",
+  "location": "Benton Hart Stadium",
+  "id": "4932308@mmboltapi.azurewebsites.net|2027-01-27"
+ },
+ {
+  "date": "2027-01-27",
+  "time": "5:00 PM",
+  "team": "Girls Soccer",
+  "level": "JV",
+  "opponent": "Valhalla",
+  "homeAway": "Home",
+  "location": "Benton Hart Stadium",
+  "id": "4932292@mmboltapi.azurewebsites.net|2027-01-27"
+ },
+ {
+  "date": "2027-01-27",
+  "time": "6:00 PM",
+  "team": "Girls Water Polo",
+  "level": "Varsity",
+  "opponent": "Grossmont",
+  "homeAway": "Home",
+  "location": "Helix",
+  "id": "4932396@mmboltapi.azurewebsites.net|2027-01-27"
+ },
+ {
+  "date": "2027-01-27",
+  "time": "5:00 PM",
+  "team": "Girls Water Polo",
+  "level": "JV",
+  "opponent": "Grossmont",
+  "homeAway": "Home",
+  "location": "Helix",
+  "id": "4932380@mmboltapi.azurewebsites.net|2027-01-27"
  }
 ]
