@@ -681,6 +681,16 @@
  },
  {
   "date": "2027-01-20",
+  "time": "5:00 PM",
+  "team": "Girls Soccer",
+  "level": "JV",
+  "opponent": "Bonita Vista",
+  "homeAway": "Home",
+  "location": "Benton Hart Stadium",
+  "id": "5052446@mmboltapi.azurewebsites.net|2027-01-20"
+ },
+ {
+  "date": "2027-01-20",
   "time": "6:00 PM",
   "team": "Girls Water Polo",
   "level": "Varsity",
