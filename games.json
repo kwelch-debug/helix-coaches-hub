@@ -1,35 +1,5 @@
 [
  {
-  "date": "2026-12-29",
-  "time": "7:30 PM",
-  "team": "Boys Basketball",
-  "level": "JV",
-  "opponent": "Morse",
-  "homeAway": "Away",
-  "location": "Crawford HS",
-  "id": "5014457@mmboltapi.azurewebsites.net|2026-12-29"
- },
- {
-  "date": "2026-12-29",
-  "time": "10:30 AM",
-  "team": "Girls Basketball",
-  "level": "JV",
-  "opponent": "San Diego HS",
-  "homeAway": "Away",
-  "location": "Montgomery HS",
-  "id": "5014215@mmboltapi.azurewebsites.net|2026-12-29"
- },
- {
-  "date": "2026-12-29",
-  "time": "9:00 AM",
-  "team": "Girls Wrestling",
-  "level": "Varsity",
-  "opponent": "Girls Battle for the Belt",
-  "homeAway": "Away",
-  "location": "Temecula Valley High School",
-  "id": "4941244@mmboltapi.azurewebsites.net|2026-12-29"
- },
- {
   "date": "2027-01-04",
   "time": "7:30 PM",
   "team": "Boys Soccer",
@@ -928,5 +898,45 @@
   "homeAway": "Home",
   "location": "Helix",
   "id": "4932380@mmboltapi.azurewebsites.net|2027-01-27"
+ },
+ {
+  "date": "2027-01-29",
+  "time": "7:00 PM",
+  "team": "Boys Basketball",
+  "level": "Varsity",
+  "opponent": "West Hills",
+  "homeAway": "Away",
+  "location": "West Hills",
+  "id": "4932238@mmboltapi.azurewebsites.net|2027-01-29"
+ },
+ {
+  "date": "2027-01-29",
+  "time": "6:30 PM",
+  "team": "Boys Basketball",
+  "level": "JV",
+  "opponent": "West Hills",
+  "homeAway": "Home",
+  "location": "Helix Gym",
+  "id": "4932258@mmboltapi.azurewebsites.net|2027-01-29"
+ },
+ {
+  "date": "2027-01-29",
+  "time": "7:00 PM",
+  "team": "Girls Soccer",
+  "level": "Varsity",
+  "opponent": "Steele Canyon",
+  "homeAway": "Away",
+  "location": "Steele Canyon",
+  "id": "4932309@mmboltapi.azurewebsites.net|2027-01-29"
+ },
+ {
+  "date": "2027-01-29",
+  "time": "5:00 PM",
+  "team": "Girls Soccer",
+  "level": "JV",
+  "opponent": "Steele Canyon",
+  "homeAway": "Away",
+  "location": "Steele Canyon",
+  "id": "4932293@mmboltapi.azurewebsites.net|2027-01-29"
  }
 ]
