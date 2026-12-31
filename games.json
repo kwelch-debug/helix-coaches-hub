@@ -938,5 +938,25 @@
   "homeAway": "Away",
   "location": "Steele Canyon",
   "id": "4932293@mmboltapi.azurewebsites.net|2027-01-29"
+ },
+ {
+  "date": "2027-01-30",
+  "time": "10:00 AM",
+  "team": "Boys Soccer",
+  "level": "Freshman",
+  "opponent": "Mira Mesa",
+  "homeAway": "Home",
+  "location": "Helix High School",
+  "id": "4981881@mmboltapi.azurewebsites.net|2027-01-30"
+ },
+ {
+  "date": "2027-01-30",
+  "time": "9:00 AM",
+  "team": "Boys Wrestling",
+  "level": "JV",
+  "opponent": "San Pasqual JV Duals",
+  "homeAway": "Away",
+  "location": "San Pasqual High School",
+  "id": "4941306@mmboltapi.azurewebsites.net|2027-01-30"
  }
 ]
