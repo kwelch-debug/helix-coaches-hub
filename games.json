@@ -958,5 +958,15 @@
   "homeAway": "Away",
   "location": "San Pasqual High School",
   "id": "4941306@mmboltapi.azurewebsites.net|2027-01-30"
+ },
+ {
+  "date": "2027-02-01",
+  "time": "7:00 PM",
+  "team": "Boys Soccer",
+  "level": "Freshman",
+  "opponent": "El Capitan",
+  "homeAway": "Away",
+  "location": "El Capitan High School",
+  "id": "4981882@mmboltapi.azurewebsites.net|2027-02-01"
  }
 ]
